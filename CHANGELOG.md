@@ -1,3 +1,7 @@
+# 2.0.0-beta.4 — PF2e 8.7.2
+
+- Verified for PF2e 8.7.2 on Foundry 14.371 (8.7.2 requires 14.371). No code changes were needed: 8.7.2 changed no API this module uses.
+
 # 2.0.0-beta.3 — journal and Reign fixes
 
 - Execution and follow-up journals are now replaced, not merged. Before, a new action inherited the previous action's riders, so any Continuation after Eye Gouge (or another Continuation) failed with "Continuation damage was already claimed". Found in a live Forge showcase.
